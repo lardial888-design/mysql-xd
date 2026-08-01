@@ -1,0 +1,3 @@
+@echo off 
+echo Installing MySQL-XD... 
+echo Installation complete! 

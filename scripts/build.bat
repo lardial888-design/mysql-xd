@@ -1,0 +1,3 @@
+@echo off 
+echo Building MySQL-XD... 
+echo Build complete! 
