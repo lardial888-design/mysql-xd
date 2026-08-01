@@ -2,6 +2,7 @@
 [![GitHub forks](https://img.shields.io/github/forks/lardial888-design/mysql-xd.svg?style=social)](https://github.com/lardial888-design/mysql-xd)
 [![License](https://img.shields.io/badge/license-GPLv2-blue.svg)](LICENSE)
 [![Vercel](https://img.shields.io/badge/vercel-deployed-brightgreen.svg)](https://mysql-xd.vercel.app)
+[![Docker Pulls](https://img.shields.io/docker/pulls/dmitriyddd/mysql-xd.svg)](https://hub.docker.com/r/dmitriyddd/mysql-xd)
 
 # 🚀 MySQL-XD
 
